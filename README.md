@@ -7,7 +7,8 @@
   vspace="10"
   src="https://i.programmerhumor.io/2025/05/894a88a0f606f12d94d6cd2cb640de96456f894e4417dfc5c3303d70f2e5dffb.png" 
 />
-<p style="font-size:48px;"><strong>👋 Hi, I'm Akshat Gupta</strong></p>
+<!-- <p style="font-size:48px;"><strong>👋 Hi, I'm Akshat Gupta</strong></p> -->
+<p style="font-size:48px;"><strong>👋 Hi, This is Akshat Gupta!</strong></p>
 
 - **Final-year Undergraduate @ IIT Kanpur**
 - **Former Software Engineering Intern @ Deutsche Bank | Secured PPO**
