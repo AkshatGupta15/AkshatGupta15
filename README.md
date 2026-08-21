@@ -95,22 +95,54 @@ Here are some ideas to get you started:
 <img align="left" alt="Git" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
 
 -->
-<br>
-<br>
-<br>
-<br>
 
-<h1 align="center"><img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='25' /> My Github Stats:</h1>
+
+
+<h1 align="center">
+  <img src="https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif"
+       width="25" />
+  My Github Stats:
+</h1>
 
 <div align="center">
-<span><img src="https://github-readme-stats-sigma-five.vercel.app/api?username=akshatgupta15&show_icons=true&locale=en" alt="yashlm" /></span>
-<span><img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=akshatgupta15&show_icons=true&locale=en&layout=compact" alt="yashlm"/></span>
-<span><img  src="https://github-readme-streak-stats.herokuapp.com/?user=akshatgupta15&bg_color=1e1e2e&text_color=cdd6f4" alt="yashlm" /></span>
+
+<a href="https://github.com/akshatgupta15">
+  <img
+    height="180"
+    src="https://github-readme-stats-fast.vercel.app/api?username=akshatgupta15&show_icons=true&include_all_commits=true&theme=dark"
+    alt="Akshat's GitHub Stats"
+  />
+</a>
+
+<a href="https://github.com/akshatgupta15">
+  <img
+    height="180"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=akshatgupta15&layout=compact&theme=dark"
+    alt="Akshat's Top Languages"
+  />
+</a>
+
+<br><br>
+
+<a href="https://github.com/akshatgupta15">
+  <img
+    src="https://github-readme-stats-fast.vercel.app/api/streak?username=akshatgupta15&theme=dark"
+    alt="Akshat's GitHub Streak"
+  />
+</a>
+
 </div>
 
 <br>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=akshatgupta15&style=flat-square&color=blueviolet" alt="profile-views" width="120"/>
+  <img
+    src="https://komarev.com/ghpvc/?username=akshatgupta15&style=flat-square&color=blueviolet"
+    alt="Profile Views"
+    width="120"
+  />
 </div>
+
+
+
 
