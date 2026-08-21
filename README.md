@@ -30,6 +30,10 @@ _May the Force be with you._
 <a href="https://www.linkedin.com/in/akshat-5709a7282/" alt="linkedin" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" width="100px" height="25">
 </a>
+<a href="https://drive.google.com/drive/folders/1vbUYJbDLR3i3R1HGJR7Wx9iLaiHE8Z7W?usp=sharing" alt="resume" target="_blank">
+  <img src="https://img.shields.io/badge/Resume-red?style=for-the-badge&logo=googledrive&logoColor=white" width="100px" height="25">
+</a>
+
 <a href="https://home.iitk.ac.in/~akshat23" alt="website" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-darkgreen" width="80px" height="25">
 </a>
