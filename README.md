@@ -14,6 +14,7 @@
 - **Former Software Engineering Intern @ Deutsche Bank | Secured PPO**
 - Former **Secretary, Programming Club IIT Kanpur** & **Web Head, Students' Placement Office**
 - Represented **IIT Kanpur** at **Inter IIT Tech Meet 13.0 (Dream11)** and **Inter IIT Tech Meet 14.0 (Adobe)**
+- Built [**Go Concurrency Lab**](https://go.akshatgupta.dev), a free interactive course on Go concurrency
 
 I wouldn't describe myself as the loudest person in the room. I usually take my time to observe, listen, and understand before I speak. But once I'm comfortable, I genuinely enjoy sharing ideas, collaborating with people, and helping wherever I can. 
 
